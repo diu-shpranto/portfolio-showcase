@@ -59,6 +59,17 @@ Focused on clean UI, responsiveness, and performance.
 
 ---
 
+## 📂 Projects Featured
+
+- ShopiQue Prime Store — https://shopiqueprimestore.netlify.app/
+- Xolve International School — https://diu-shpranto.github.io/xolve-international-school/
+- Bhromondotcom — https://bhromondotcom.vercel.app/
+- Sub Manager — https://submanager-xi.vercel.app/
+- XolveKart — https://xolvekart.netlify.app/
+- XolveManager — https://xolvemanager.vercel.app/
+
+---
+
 ## 📬 Contact
 
 * GitHub: https://github.com/diu-shpranto
